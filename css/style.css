@@ -480,3 +480,93 @@ header {
   border: none;
   cursor: pointer;
 }
+
+.lifestyle {
+  box-sizing: border-box;
+  min-height: 1476px;
+  padding-top: 141px;
+  background: url(../images/palms-bg.png) no-repeat center/cover #010a20;
+}
+
+.lifestyle-container {
+  max-width: 1056px;
+  margin: 0 auto;
+}
+
+.lifestyle-title {
+  margin: 0 0 110px;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 50px;
+  text-align: center;
+  color: var(--white);
+}
+
+.lifestyle-video {
+  position: relative;
+}
+
+.lifestyle-video-btn {
+  position: absolute;
+  top: 40%;
+  left: 46%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96px;
+  height: 96px;
+  border: none;
+  border-radius: 9999px;
+  background: #e93a7d;
+  cursor: pointer;
+}
+
+.lifestyle-video-btn-logo,
+.lifestyle-card-img::after {
+  width: 0;
+  height: 0;
+  margin-left: 4px;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 16px solid var(--white);
+}
+
+.lifestyle-cards {
+  display: grid;
+  grid-template-columns: 610px 610px;
+  -moz-column-gap: 74px;
+       column-gap: 74px;
+  max-width: 1285px;
+  margin: 125px 0 0 -82px;
+}
+
+.lifestyle-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 42px;
+}
+
+.lifestyle-card-content {
+  padding-top: 2px;
+  max-width: 336px;
+}
+
+.lifestyle-card-content-title {
+  margin: 0 0 24px;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 27px;
+  color: var(--white);
+}
+
+.lifestyle-card-content-desc {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0.5px;
+  color: var(--white);
+  opacity: 0.7;
+}
