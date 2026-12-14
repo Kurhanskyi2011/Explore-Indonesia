@@ -199,8 +199,12 @@ header {
     background: var(--main-red);
     border: none;
     cursor: pointer;
+    transition: .5s;
   }
-
+    &-btn:hover{
+      background: rgba(255, 255, 255, 0.8);
+      color: var(--main-red);
+    }
   &-bottom {
     display: flex;
     align-items: flex-end;
@@ -267,7 +271,7 @@ header {
     justify-content: center;
     align-items: center;
     &-play {
-      position: relative;
+      position: absolute;
       z-index: 2;
       top: 50%;
       left: 50%;
@@ -276,9 +280,6 @@ header {
       border-radius: 50%;
       border: none;
       background: var(--white);
-      display: flex;
-      align-items: center;
-      justify-content: center;
       cursor: pointer;
       &-icon {
         padding-left: 6px;
@@ -292,79 +293,260 @@ header {
 .destinations {
   width: 100%;
   background: var(--blue---background);
+
+  &-top-bg,
+  &-bottom-bg {
+    width: 100%;
+    padding: 100px 20px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  &-top-bg {
+    background: linear-gradient(0deg, #010a20 0%, rgba(1, 10, 32, 0) 100%),
+      url(../images/destintaion-section-shadow1.png);
+  }
+
+  &-bottom-bg {
+    background: linear-gradient(180deg, #010a20 0%, rgba(1, 10, 32, 0) 100%),
+      url(../images/destination-section-shadow2.png);
+  }
+
+  &-top,
+  &-bottom {
+    max-width: 1261px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 130px;
+
+    &-content {
+      max-width: 480px;
+    }
+
+    &-title {
+      font-family: "DM Sans", sans-serif;
+      font-weight: 700;
+      font-size: 42px;
+      line-height: 119%;
+      color: var(--white);
+      margin-bottom: 24px;
+    }
+
+    &-desc {
+      font-family: "DM Sans", sans-serif;
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 156%;
+      letter-spacing: 0.01em;
+      color: var(--text-lighten);
+      margin-bottom: 32px;
+    }
+
+    &-btn {
+      border-radius: 32px;
+      padding: 16px 24px;
+      width: 179px;
+      height: 59px;
+      background: var(--main-red);
+      font-family: "DM Sans", sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      line-height: 150%;
+      text-align: center;
+      color: var(--white);
+      border: none;
+      cursor: pointer;
+    }
+  }
+
+  &-bottom {
+    flex-direction: row-reverse;
+  }
 }
 
 
-.destinations-top-bg,
-.destinations-bottom-bg {
-  width: 100%;
-  padding: 100px 20px;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
 
-.destinations-top-bg {
-  background: 
-    linear-gradient(0deg, #010a20 0%, rgba(1, 10, 32, 0) 100%),
-    url(../images/destintaion-section-shadow1.png);
-}
-
-.destinations-bottom-bg {
-  background: linear-gradient(180deg, #010a20 0%, rgba(1, 10, 32, 0) 100%),
-   url(../images/destination-section-shadow2.png);
-}
-
-
-.destinations-top,
-.destinations-bottom {
-  max-width: 1261px; 
-  margin: 0 auto;    
+.explore {
+  background: url(../images/explore-bg.png) no-repeat center / cover;
+  min-height: 2207px;
+  padding-top: 127px;
   display: flex;
-  align-items: center;
+  flex-direction: column;
   justify-content: space-between;
-  gap: 130px;
+  align-items: center;
+
+  &-gallery {
+    &-title {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 45px;
+      font-family: "DM Sans", sans-serif;
+      font-weight: 700;
+      font-size: 50px;
+      line-height: 150%;
+      text-align: center;
+      color: var(--blue---background);
+    }
+
+    &-image-container {
+      display: flex;
+      align-items: center;
+      gap: 31px;
+
+      &::before,
+      &::after {
+        content: '';
+        cursor: pointer;
+        width: 15px;
+        height: 24px;
+        background: url(../images/left-arrow.png) no-repeat center / cover;
+      }
+
+      &::before {
+        margin-right: 62px;
+      }
+
+      &::after {
+        margin-left: 62px;
+        rotate: 180deg;
+      }
+    }
+
+    &-dot-container {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    &-dot {
+      width: 19px;
+      height: 19px;
+      border-radius: 9999px;
+      background: var(--grey-reduced);
+
+      &:nth-child(4) {
+        width: 50px;
+        background: var(--main-red);
+      }
+    }
+  }
+
+  &-info {
+    width: 100%;
+    height: 794px;
+    background: rgba(2, 12, 33, 0.9);
+  }
 }
 
-.destinations-bottom {
-  flex-direction: row-reverse;
+
+
+
+.explore-info {
+  bottom: 201px;
+
+  &-title {
+    display: flex;
+    justify-content: center;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--white);
+    margin-top: 201px;
+  }
+
+  &-desc {
+    display: flex;
+    margin: 37px auto 0;
+    max-width: 484px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 156%;
+    letter-spacing: 0.03em;
+    text-align: center;
+    color: var(--text-lighten);
+  }
+
+  &-numbers-container {
+    max-width: 1275px;
+    margin: 39px auto 0;
+    display: flex;
+    justify-content: space-between;
+    color: var(--white);
+    text-align: center;
+  }
+
+  &-numbers {
+    &-title {
+      font-family: "DM Sans", sans-serif;
+      font-weight: 700;
+      font-size: 42px;
+      line-height: 117%;
+      letter-spacing: 0.01em;
+      text-align: center;
+      color: var(--main-red);
+    }
+
+    &-desc {
+      max-width: 340px;
+      font-family: "DM Sans", sans-serif;
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 156%;
+      letter-spacing: 0.03em;
+      text-align: center;
+      color: var(--text-lighten);
+    }
+  }
 }
 
-.destinations-top-content,
-.destinations-bottom-content {
-  max-width: 480px;
-}
-.destinations-top-title,
-.destinations-bottom-title {
-  font-family: "DM Sans", sans-serif;
+
+.about {
+  background: url(../images/waves-bg.png);
+  min-height: 820px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 34px;
+  &-title {
+    font-family: "DM Sans", sans-serif;
 font-weight: 700;
 font-size: 42px;
 line-height: 119%;
-color: var(--white);
-margin-bottom: 24px;
+text-align: center;
+color: #000;
+max-width: 614px;
 }
-.destinations-top-desc,
-.destinations-bottom-desc {
+&-desc {
   font-family: "DM Sans", sans-serif;
 font-weight: 400;
 font-size: 18px;
 line-height: 156%;
-letter-spacing: 0.01em;
-color: var(--text-lighten);
-margin-bottom: 32px;
+letter-spacing: 0.03em;
+text-align: center;
+color: var(--paragraph-dark);
+max-width: 470px;
 }
-.destinations-top-btn,
-.destinations-bottom-btn {
-  border-radius: 32px;
-padding: 16px 24px;
-width: 179px;
-height: 59px;
-background: var(--main-red);
-font-family: "DM Sans", sans-serif;
+&-btn {
+  font-family: "DM Sans", sans-serif;
 font-weight: 700;
 font-size: 18px;
 line-height: 150%;
 text-align: center;
 color: var(--white);
+border-radius: 122px;
+padding: 16px 24px;
+width: 210px;
+height: 64px;
+background: var(--main-red);
 border: none;
+cursor: pointer;
+}
 }
