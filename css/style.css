@@ -75,6 +75,11 @@ header {
   align-items: center;
   flex-wrap: nowrap;
 }
+@media (max-width: 1200px) {
+  .nav-list {
+    display: none;
+  }
+}
 .nav-list-item {
   font-family: "DM Sans", sans-serif;
   font-weight: 700;

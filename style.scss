@@ -87,6 +87,9 @@ header {
     gap: 62px;
     align-items: center;
     flex-wrap: nowrap;
+    @media (max-width: 1200px) {
+      display: none;
+  }
     &-item {
       font-family: "DM Sans", sans-serif;
       font-weight: 700;
