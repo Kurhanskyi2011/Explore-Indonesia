@@ -227,12 +227,16 @@ header {
     }
 
     @media (max-width: 1315px) {
-      font-size: clamp(48px, 9vw, 88px);
+      font-size: 80px;
       max-width: 100%;
     }
 
+    @media (max-width: 1024px) {
+      font-size: 68px;
+    }
+
     @media (max-width: 768px) {
-      font-size: clamp(44px, 11vw, 72px);
+      font-size: 56px;
     }
 
     @media (max-width: 480px) {
@@ -444,13 +448,16 @@ header {
 
     @media (max-width: 1315px) {
       width: 100%;
-      height: auto;
-      aspect-ratio: 417 / 254;
+      height: 300px;
       flex-shrink: 1;
     }
 
+    @media (max-width: 768px) {
+      height: 260px;
+    }
+
     @media (max-width: 480px) {
-      aspect-ratio: 343 / 200;
+      height: 200px;
     }
   }
 
@@ -463,11 +470,9 @@ header {
     align-items: center;
 
     img {
-      @media (max-width: 1315px) {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-      }
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
 
     &-play {
@@ -522,6 +527,26 @@ header {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+
+    @media (max-width: 1496px) {
+      padding: 80px 20px;
+    }
+
+    @media (max-width: 1024px) {
+      padding: 60px 20px;
+    }
+
+    @media (max-width: 768px) {
+      padding: 48px 16px;
+    }
+
+    @media (max-width: 480px) {
+      padding: 40px 16px;
+    }
+
+    @media (max-width: 375px) {
+      padding: 32px 12px;
+    }
   }
 
   &-top-bg {
@@ -543,8 +568,87 @@ header {
     justify-content: space-between;
     gap: 130px;
 
+    @media (max-width: 1496px) {
+      max-width: 983px;
+      gap: 101px;
+    }
+
+    @media (max-width: 1200px) {
+      max-width: 864px;
+      gap: 89px;
+    }
+
+    @media (max-width: 1024px) {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 100%;
+      gap: 52px;
+      box-sizing: border-box;
+    }
+
+    @media (max-width: 768px) {
+      max-width: 331px;
+      gap: 40px;
+    }
+
+    @media (max-width: 480px) {
+      max-width: 315px;
+      gap: 32px;
+    }
+
+    @media (max-width: 375px) {
+      max-width: 100%;
+      gap: 24px;
+    }
+
+&-image {
+  object-fit: cover;
+  border-radius: 12px;
+
+  @media (max-width: 1496px) {
+    width: 492px;
+    height: 358px;
+  }
+
+  @media (max-width: 1200px) {
+    width: 432px;
+    height: 315px;
+  }
+
+  @media (max-width: 1024px) {
+    width: 314px;
+    height: 232px;
+  }
+
+  @media (max-width: 768px) {
+    width: 90%;
+    height: 232px;
+  }
+
+  @media (max-width: 480px) {
+    width: 100%;
+    height: 210px;
+  }
+
+  @media (max-width: 375px) {
+    width: 100%;
+    height: 180px;
+  }
+}
+
     &-content {
       max-width: 480px;
+
+      @media (max-width: 1200px) {
+        max-width: 340px;
+      }
+
+      @media (max-width: 1024px) {
+        max-width: 100%;
+        width: 100%;
+      }
     }
 
     &-title {
@@ -554,6 +658,34 @@ header {
       line-height: 119%;
       color: var(--white);
       margin-bottom: 24px;
+      text-align: center;
+
+      @media (max-width: 1496px) {
+        font-size: 36px;
+      }
+
+      @media (max-width: 1200px) {
+        font-size: 32px;
+        margin-bottom: 20px;
+      }
+
+      @media (max-width: 1024px) {
+        font-size: 40px;
+        line-height: 115%;
+      }
+
+      @media (max-width: 768px) {
+        font-size: 32px;
+        margin-bottom: 16px;
+      }
+
+      @media (max-width: 480px) {
+        font-size: 28px;
+      }
+
+      @media (max-width: 375px) {
+        font-size: 24px;
+      }
     }
 
     &-desc {
@@ -564,6 +696,33 @@ header {
       letter-spacing: 0.01em;
       color: var(--text-lighten);
       margin-bottom: 32px;
+      text-align: center;
+
+      @media (max-width: 1496px) {
+        font-size: 17px;
+        margin-bottom: 28px;
+      }
+
+      @media (max-width: 1200px) {
+        font-size: 16px;
+        max-width: 1000px;
+      }
+
+      @media (max-width: 768px) {
+        margin-bottom: 24px;
+        max-width: 600px;
+      }
+
+      @media (max-width: 480px) {
+        font-size: 14px;
+        margin-bottom: 20px;
+        max-width: 450px;
+      }
+
+      @media (max-width: 375px) {
+        font-size: 13px;
+        max-width: 315px;
+      }
     }
 
     &-btn {
@@ -580,21 +739,55 @@ header {
       color: var(--white);
       border: none;
       cursor: pointer;
+
+      @media (max-width: 1496px) {
+        width: 165px;
+        height: 54px;
+        font-size: 16px;
+      }
+      @media (max-width: 1024px){
+        display: block;
+        margin: 0 auto;
+
+      }
+      @media (max-width: 768px) {
+        width: 150px;
+        height: 50px;
+        padding: 12px 20px;
+      }
+
+      @media (max-width: 480px) {
+        width: 140px;
+        height: 46px;
+        font-size: 14px;
+      }
+
+      @media (max-width: 375px) {
+        width: 100%;
+        max-width: 160px;
+        height: 44px;
+      }
     }
   }
 
   &-bottom {
     flex-direction: row-reverse;
+
+    @media (max-width: 1024px) {
+      flex-direction: column;
+    }
   }
 }
 
 
-
 .explore {
+    display: flex;
+  display: none;  //ПРИБРАТИ КОЛИ ДОРОБЛЮ DESTINATIONS
+
   background: url(../images/explore-bg.png) no-repeat center / cover;
   min-height: 2207px;
   padding-top: 127px;
-  display: flex;
+
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
@@ -668,7 +861,6 @@ header {
 
 .explore-info {
   bottom: 201px;
-
   &-title {
     display: flex;
     justify-content: center;
@@ -777,7 +969,7 @@ cursor: pointer;
   min-height: 1476px;
   padding-top: 141px;
   background: url(../images/palms-bg.png) no-repeat center / cover #010a20;
-
+    display: none; //ПРИБРАТИ КОЛИ ДОРОБЛЮ СЕКЦІЮ ДО ЦІЄЇ
   &-container {
     max-width: 1056px;
     margin: 0 auto;
