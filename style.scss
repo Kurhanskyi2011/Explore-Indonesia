@@ -173,10 +173,7 @@ header {
     align-items: center;
 
     @media (max-width: 375px) {
-      left: 12px;
-      top: 68px;
-      bottom: auto;
-      width: 2px;
+        display: none;
     }
   }
 
@@ -250,12 +247,12 @@ header {
     line-height: 108%;
     text-transform: uppercase;
     color: var(--white);
-    max-width: 627px;
+    max-width: 314px;
     margin-bottom: 24px;
 
     @media (max-width: 375px) {
       max-width: 314px;
-      font-size: 58px;
+      font-size: 50px;
       line-height: 63px;
       margin-bottom: 8px;
     }
@@ -325,49 +322,51 @@ header {
       }
     }
 
-    &-num {
-      display: block;
-      font-family: "Roboto", sans-serif;
-      font-weight: 900;
-      font-size: 16px;
-      text-transform: uppercase;
-      color: var(--main-red);
-      margin-bottom: 14px;
-
-      @media (max-width: 375px) {
+    &-items {
+      &-num {
+        display: block;
+        font-family: "Roboto", sans-serif;
+        font-weight: 900;
         font-size: 16px;
-        line-height: 19px;
-        margin-bottom: 4px;
+        text-transform: uppercase;
+        color: var(--main-red);
+        margin-bottom: 14px;
+
+        @media (max-width: 375px) {
+          font-size: 16px;
+          line-height: 19px;
+          margin-bottom: 4px;
+        }
       }
-    }
 
-    &-title {
-      font-family: "DM Sans", sans-serif;
-      font-weight: 700;
-      font-size: 26px;
-      line-height: 156%;
-      color: var(--white);
-      margin-bottom: 6px;
-
-      @media (max-width: 375px) {
+      &-title {
+        font-family: "DM Sans", sans-serif;
+        font-weight: 700;
         font-size: 26px;
-        line-height: 41px;
-        margin-bottom: 5px;
+        line-height: 156%;
+        color: var(--white);
+        margin-bottom: 6px;
+
+        @media (max-width: 375px) {
+          font-size: 26px;
+          line-height: 41px;
+          margin-bottom: 5px;
+        }
       }
-    }
 
-    &-text {
-      font-family: "DM Sans", sans-serif;
-      font-weight: 400;
-      font-size: 18px;
-      line-height: 156%;
-      letter-spacing: 0.03em;
-      color: #939393;
+      &-text {
+        font-family: "DM Sans", sans-serif;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 156%;
+        letter-spacing: 0.03em;
+        color: #939393;
 
-      @media (max-width: 375px) {
-        font-size: 16px;
-        line-height: 24px;
-        letter-spacing: 0.5px;
+        @media (max-width: 375px) {
+          font-size: 16px;
+          line-height: 24px;
+          letter-spacing: 0.5px;
+        }
       }
     }
 
@@ -382,6 +381,7 @@ header {
       padding: 35px 32px 30px;
     }
   }
+
 
   &-video-box {
     position: relative;
@@ -648,6 +648,7 @@ header {
           width: 12px;
           height: 20px;
           margin: 0px;
+          display: none;
         }
       }
 
@@ -937,6 +938,7 @@ header {
   box-sizing: border-box;
   padding-top: 141px;
   background: url(../images/palms-bg.png) no-repeat center / cover #010a20;
+  padding-bottom: 255px;
 
   &-container {
     max-width: 1056px;
@@ -1122,4 +1124,190 @@ header {
   @media (max-width: 375px) {
     padding: 83px 30px 37px;
   }
+}
+
+
+.gallery {
+  padding: 158px 0px 228px;
+  background: var(--white);
+
+  @media (max-width: 375px) {
+    padding: 32px 30px 40px;
+  }
+
+  &-information {
+    &-title {
+      margin: 0px;
+      font-family: "DM Sans", sans-serif;
+      font-weight: 700;
+      font-size: 60px;
+      line-height: 90px;
+      text-align: center;
+      color: var(--blue---background);
+
+      @media (max-width: 375px) {
+        font-size: 40px;
+        line-height: 46px;
+      }
+    }
+
+    &-desc {
+      max-width: 511px;
+      margin: 24px auto 0px;
+      font-family: "DM Sans", sans-serif;
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 28px;
+      letter-spacing: 0.2px;
+      text-align: center;
+      color: var(--paragraph-dark);
+
+      @media (max-width: 375px) {
+        max-width: 314px;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0.5px;
+      }
+    }
+  }
+
+  &-images {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 30px;
+    width: 1170px;
+    height: 770px;
+    margin: 62px auto 0px;
+
+    @media (max-width: 375px) {
+      display: block;
+      position: relative;
+      width: 315px;
+      height: 480px;
+      margin-top: 32px;
+    }
+
+    &-item {
+      width: 370px;
+      height: 370px;
+      object-fit: cover;
+      border-radius: 10px;
+
+      @media (max-width: 375px) {
+        width: 151px;
+        height: 153px;
+      }
+
+      &:nth-child(1),
+      &:nth-child(4) {
+        height: 530px;
+
+        @media (max-width: 375px) {
+          height: 217px;
+        }
+      }
+
+      &:nth-child(2),
+      &:nth-child(3) {
+        height: 210px;
+
+        @media (max-width: 375px) {
+          height: 86px;
+        }
+      }
+      @media (max-width: 375px) {
+        position: absolute;
+
+        &:nth-child(1) { top: 0px; left: 0px; }
+        &:nth-child(2) { top: 229px; left: 0px; }
+        &:nth-child(3) { top: 0px; left: 164px; }
+        &:nth-child(4) { top: 98px; left: 164px; }
+        &:nth-child(5) { top: 327px; left: 0px; }
+        &:nth-child(6) { top: 327px; left: 164px; }
+      }
+    }
+  }
+}
+
+
+
+.steps {
+  padding: 119px 0 117px 387px;
+  background: #dce8f2;
+}
+.steps-container {
+}
+.steps-title {
+  font-family: "DM Sans", sans-serif;
+font-weight: 700;
+font-size: 60px;
+line-height: 150%;
+color: var(--blue---background);
+}
+.steps-list{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+.steps-list::before {
+}
+.steps-item {
+  display: flex;
+    margin-top: 94px;
+}
+.steps-item-number {
+
+}
+.steps-item-content {
+  max-width: 1038px;
+  margin-left: 44px;
+}
+.steps-item-title {
+  font-family: "DM Sans", sans-serif;
+font-weight: 700;
+font-size: 26px;
+line-height: 156%;
+color: var(--blue---background);
+}
+.steps-item-desc {
+  font-family: "DM Sans", sans-serif;
+font-weight: 400;
+font-size: 23px;
+line-height: 162%;
+color: var(--light-text);
+}
+.steps-travel {
+  display: flex;
+  margin-top: 94px;
+}
+.steps-travel-video {
+}
+.steps-travel-video-img {
+}
+.steps-travel-video-btn {
+}
+.steps-travel-video-btn-logo {
+}
+.steps-travel-content {
+  margin-left: 45px;
+}
+.steps-travel-title {
+  font-family: "DM Sans", sans-serif;
+font-weight: 700;
+font-size: 26px;
+line-height: 156%;
+color: var(--blue---background);
+}
+.steps-travel-desc {
+  font-family: "DM Sans", sans-serif;
+font-weight: 400;
+font-size: 23px;
+line-height: 162%;
+color: var(--light-text);
+  max-width: 446px;
+}
+.steps-item-btn {
 }
